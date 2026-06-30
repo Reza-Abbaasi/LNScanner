@@ -47,6 +47,20 @@ Go to the project directory:
 cd LNScanner
 ```
 
+Create a virtual environment (recommended):
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment:
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
 Install the required packages:
 
 ```bash
